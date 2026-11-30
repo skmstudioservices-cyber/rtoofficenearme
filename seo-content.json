@@ -1,0 +1,69 @@
+{
+  "origin": "https://rtoofficenearme.pages.dev",
+  "siteName": "RTO Offices Near Me",
+  "slug": "rto-driving-licence-rc-service-guide",
+  "categoryLabel": "RTO office",
+  "kicker": "Transport office services",
+  "title": "RTO Office Visit Guide: Driving Licence, Vehicle Registration and Documents",
+  "description": "Understand common RTO services, prepare documents for a licence or registration visit, and use official Parivahan services to check current requirements.",
+  "intro": "RTO processes can differ by state, vehicle type and application stage. Many services start online, while appointments, tests, document verification or inspection may still require a visit. Use the official Parivahan portal for the current process rather than relying on an old checklist.",
+  "guideCardTitle": "RTO guide: licence, RC and document checklist",
+  "guideCardDescription": "Find the right transport office and verify current service steps before travelling.",
+  "sections": [
+    {
+      "heading": "Identify the correct service and office",
+      "body": "Driving licence work, learner's licence tests, vehicle registration, ownership transfer, permit services and fitness certification are not the same process. Start with the service name and the state selected in the official portal. The office responsible may depend on the registered address, vehicle jurisdiction or application already on file.",
+      "points": [
+        "Write down the service and application stage before visiting.",
+        "Use the state and RTO selected in your official application.",
+        "Check whether an appointment or online fee payment is required.",
+        "Do not assume every RTO counter handles every service."
+      ]
+    },
+    {
+      "heading": "Prepare documents from the official checklist",
+      "body": "Document requirements may vary by application, state and applicant circumstances. The portal's current checklist should take precedence over a generic article. Keep the application number, payment receipt and appointment details accessible, and carry originals only when official instructions require verification.",
+      "points": [
+        "Check identity and address proof requirements for the exact service.",
+        "For vehicle work, confirm which registration, insurance or fitness papers apply.",
+        "Carry the application acknowledgement and payment receipt.",
+        "Keep copies of submitted records and note any deficiency memo."
+      ]
+    },
+    {
+      "heading": "Track the application and avoid unofficial agents",
+      "body": "Use the official Parivahan or state transport portal to check status, appointment availability and service instructions. Be cautious of websites or agents that promise guaranteed licences, faster tests or approval for extra payment. Pay only through the official channel shown for the service and retain the receipt.",
+      "points": [
+        "Use the official portal and confirm the domain before entering personal details.",
+        "Never share an OTP or password with an agent.",
+        "Check the application status before making a repeat visit.",
+        "Contact the official helpdesk if a payment or status is unclear."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I apply for a driving licence online in India?",
+      "a": "Many steps are available through the official Parivahan or state transport portal, but tests, document checks or appointments may still require an in-person visit."
+    },
+    {
+      "q": "Do I need to visit the RTO for an RC transfer?",
+      "a": "The process depends on the vehicle, state and application circumstances. Start with the official ownership-transfer checklist and follow any inspection or verification instruction."
+    },
+    {
+      "q": "Which documents should I carry to an RTO?",
+      "a": "Use the official checklist for your exact service and application stage. Requirements may include identity, address, vehicle or application documents, but they vary."
+    },
+    {
+      "q": "How can I check my driving licence application status?",
+      "a": "Use the official Parivahan portal or the state transport department's authorised service with your application number. Avoid third-party sites that request OTPs."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Parivahan Sewa",
+      "url": "https://parivahan.gov.in/",
+      "note": "Official transport services, application links and guidance."
+    }
+  ]
+}
