@@ -65,5 +65,66 @@
       "url": "https://parivahan.gov.in/",
       "note": "Official transport services, application links and guidance."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "rto-driving-licence-registration-and-document-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "RTO office",
+      "title": "RTO Services: Driving Licence, Vehicle Registration and Document Preparation",
+      "description": "Prepare for an RTO or transport-office task with official Parivahan services, document checks, appointment details and fraud-aware payment practices.",
+      "intro": "An RTO map listing helps you locate a transport office, but it cannot confirm jurisdiction, counter availability or whether your application needs an in-person visit. Use the official Parivahan or state transport portal to identify the responsible RTO and current process.",
+      "sections": [
+        {
+          "heading": "Identify the correct RTO and online service",
+          "body": "Driving-licence and vehicle-registration services are tied to jurisdiction and application type. Start with the official Parivahan service or relevant state transport portal and confirm whether the task is online, appointment-based or requires an office visit. Check the RTO code and office address before travelling.",
+          "points": [
+            "Use the official Parivahan or state transport portal.",
+            "Confirm the RTO jurisdiction for your address or vehicle record.",
+            "Check whether an appointment or online step is required."
+          ]
+        },
+        {
+          "heading": "Prepare documents and application references",
+          "body": "Document requirements differ for learner licences, driving tests, renewals, address changes, vehicle transfers and registration work. Follow the current official checklist for the specific service. Keep your application number, payment receipt and appointment confirmation available, and submit only the documents requested.",
+          "points": [
+            "Read the official checklist for the exact service.",
+            "Keep the application number, receipt and appointment details.",
+            "Check originals and copies required before the visit."
+          ]
+        },
+        {
+          "heading": "Avoid unofficial agents and track the request",
+          "body": "Use the published government portal and payment route. Be cautious of callers or intermediaries promising guaranteed approval or asking for OTPs and passwords. Track the application with the official reference and contact the transport department through its published help channel if a status appears incorrect.",
+          "points": [
+            "Pay through the official portal or approved counter.",
+            "Never share OTPs, passwords or account credentials.",
+            "Keep the receipt and track the application using its reference."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can every RTO process every driving-licence or RC request?",
+          "a": "No. Services and jurisdiction depend on the application and transport-office rules. Confirm the responsible RTO through the official portal."
+        },
+        {
+          "q": "Where should I check the latest document list?",
+          "a": "Use the official Parivahan service or state transport department portal for your exact application."
+        },
+        {
+          "q": "Should I pay an agent who guarantees an RTO approval?",
+          "a": "Be cautious of guaranteed-approval claims. Use official government channels and never share OTPs or passwords."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Parivahan — Ministry of Road Transport and Highways",
+          "url": "https://parivahan.gov.in/",
+          "note": "Official vehicle and driving-licence services."
+        }
+      ]
+    }
   ]
 }
